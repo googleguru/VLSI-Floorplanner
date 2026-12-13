@@ -530,3 +530,12 @@ This repository is released under the **MIT License**.
 - [OpenROAD](https://github.com/The-OpenROAD-Project/OpenROAD) is distributed under **BSD-3-Clause**.
 - [ASAP7 PDK](https://github.com/The-OpenROAD-Project/asap7) is subject to its own license — review before use.
 - IPSD and ISCAS benchmark circuits carry their respective contest / academic licenses — do not redistribute without permission.
+
+---
+
+## Author & Research Attribution
+
+- **Researcher:** **Dr. Pavithra Guru R** (Dr. R. Pavithra Guru), Assistant Professor, Department of Computing Technologies, **SRM Institute of Science and Technology (SRMIST)**, Kattankulathur, Chennai, Tamil Nadu, India
+- **Domain:** VLSI Physical Design Research (India & Tamil Nadu) — Circuit Partitioning, Floorplanning, Placement, Clock-Tree & Timing Optimization, Yield Modeling, and ML/QML for EDA
+- **Research Hub & Publications:** https://pavithraguru.vercel.app/vlsi-physical-design-research-india-tamil-nadu/
+- **Portfolio:** https://pavithraguru.vercel.app/ | **ORCID:** [0000-0003-2403-1728](https://orcid.org/0000-0003-2403-1728) | **Google Scholar:** [Profile](https://scholar.google.com/citations?user=0v-KulYAAAAJ&hl=en) | **SRMIST:** [Faculty Profile](https://www.srmist.edu.in/faculty/dr-pavithra-guru/)
